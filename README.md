@@ -1,28 +1,75 @@
+# 👋 Hi, I'm Rahma Mohammed
 
-# 💻 Rahma Mohamed – Backend & AI Engineering Student  
+### Backend Developer | ASP.NET Core & .NET
 
-I’m a Computer Science student focused on backend development and AI. I build backend systems using **.NET**, and apply machine learning to solve practical problems using tools like **Python**, **Scikit-learn**, and **Pandas**.
+I'm a Junior Backend Developer focused on building **scalable, secure, and maintainable backend systems** using the .NET ecosystem.
 
-## 🔧 Projects
+My main experience is with **C#, ASP.NET Core, Web APIs, Entity Framework Core, SQL Server, and microservices**, with a growing interest in distributed systems, cloud technologies, and AI engineering.
 
-- **Student Admission Score Prediction**  
-  Regression model using Python to predict student scores based on demographics and academics. Used data preprocessing, Linear Regression, and Scikit-learn.
+---
 
-- **Pet Classification ML Project**  
-  Built a classification pipeline using K-Nearest Neighbors (KNN) and feature engineering to classify pet species. Tools: Python, Scikit-learn, Pandas, Matplotlib.
+## 🚀 Featured Projects
 
-- **Data Pipeline Optimization with Apache Spark**  
-  Developed an optimized Spark-based ETL pipeline for large-scale data processing (1TB/day), reducing job runtime by 30%.
+### 🌸 FloweApp — E-Commerce Backend
 
-- **Online Art Gallery (Full Stack)**  
-  Built an online platform with PHP, MySQL, and JavaScript for artists to display and sell artwork. Designed backend logic and implemented secure transactions.
+A microservices-based backend for a flower e-commerce platform.
 
-- **Event Management System (Python)**  
-  Console-based backend project for managing clients, freelancers, projects, and invoices with Python.
+**Built with:** .NET, ASP.NET Core, SQL Server, Redis, RabbitMQ, MassTransit, Docker, YARP
 
-## 🎯 Interests
-- Backend development with .NET (C#, ASP.NET Core, EF)
-- ML pipelines: data cleaning, training, and evaluation
-- Data engineering and automation tools
+* Designed backend services using a microservices architecture
+* Implemented authentication and authorization with JWT
+* Built an API Gateway using YARP
+* Implemented asynchronous communication using RabbitMQ and MassTransit
+* Used Redis for caching and real-time delivery-related data
+* Applied CQRS, MediatR, Vertical Slice Architecture, and FluentValidation
+* Containerized the system using Docker Compose
 
-📫 [LinkedIn](https://www.linkedin.com/in/rahma-mohammad-7466a6269) | [GitHub](https://github.com/rahmamohax)
+🔗 [Backend Repository](https://github.com/FloweApp-Team1/floweapp-backend)
+
+---
+
+### 🏋️ Fitness App
+
+A backend system designed to manage fitness-related functionality and user interactions.
+
+**Built with:** ASP.NET Core, C#, Entity Framework Core, SQL Server
+
+🔗 [Repository](https://github.com/Elevate-Fitness-Project-Teams/Fitness-App-Team4-GP2)
+
+---
+
+### 🏢 Gym Management System
+
+A backend application for managing gym operations, members, and related data.
+
+**Built with:** ASP.NET Core, C#, Entity Framework Core, SQL Server
+
+🔗 [Repository](https://github.com/rahmamohax/GymManagement)
+
+---
+
+## 📚 What I'm Currently Learning
+
+* Advanced .NET backend development
+* Distributed systems
+* System design & architecture
+* Cloud and deployment
+* Performance optimization
+* AI engineering and practical AI integration
+
+---
+
+## 🎯 What I Care About
+
+I enjoy understanding **how backend systems work behind the scenes** — from API design and database interactions to authentication, caching, messaging, and communication between distributed services.
+
+I'm continuously improving my skills by building real projects and learning how to design backend systems that are **reliable, maintainable, and ready to scale**.
+
+---
+
+## 🤝 Let's Connect
+
+* 💼 [LinkedIn](https://linkedin.com/in/rahma-mohammad)
+* 💻 [GitHub](https://github.com/rahmamohax)
+
+I'm always open to learning, collaborating, and discussing backend development, .NET, distributed systems, and AI.
